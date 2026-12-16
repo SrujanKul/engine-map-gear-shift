@@ -1,0 +1,9 @@
+slprj/
+*.slxc
+*.slx.autosave
+*.slx.r20*
+*.asv
+.DS_Store
+
+# course data
+data/Fall2026_Part_3.mat
